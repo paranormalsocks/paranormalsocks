@@ -1,17 +1,6 @@
 # momo bio yay
-### my pronouns are he/they but he/him if you dont know me well 😳
+he/him*
 \
-\
-<sub>my collective pronouns are:: it/its
+-# *he/they if you know me well
 
-\
-\
-i have dissociative identity disorder
-\
-morty prime fictive
-\
-i code like, once a millenium
-\
-\
-**comp***tia* `student`
 
